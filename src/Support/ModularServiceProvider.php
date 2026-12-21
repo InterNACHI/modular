@@ -59,6 +59,7 @@ class ModularServiceProvider extends ServiceProvider
 			data: $app->make(Cache::class)->read(),
 			registry: $app->make(PluginRegistry::class),
 			finders: $app->make(FinderFactory::class),
+			remember_key: $app->make('config')->get('app-modules.remember_discoveries') ? $this->getModulesBasePath() : null,
 		));
 		
 		$this->app->singleton(PluginRegistry::class);

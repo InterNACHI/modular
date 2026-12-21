@@ -91,4 +91,19 @@ return [
 	*/
 	
 	'should_discover_events' => null,
+	
+	/*
+	|--------------------------------------------------------------------------
+	| Remember Discoveries For The Process
+	|--------------------------------------------------------------------------
+	|
+	| Without a `modules:cache` file, every new application instance searches
+	| your modules again. Test suites build a new application for each test,
+	| so enabling this keeps what was discovered for the rest of the PHP
+	| process instead. Run `modules:clear` if your modules change while the
+	| process is running. This has no effect when the cache file exists.
+	|
+	*/
+	
+	'remember_discoveries' => env('MODULES_REMEMBER_DISCOVERIES', false),
 ];
